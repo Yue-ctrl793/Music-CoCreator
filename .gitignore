@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.venv-*/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Downloaded third-party code and checkpoints
+pocs/melodyt5/vendor/
+pocs/melodyt5/weights/
+
+# Datasets, training runs, and generated media
+data/
+runs/
+outputs/
+models/
+*.pt
+*.pth
+*.ckpt
+
+# Runtime and editor files
+.streamlit/
+.matplotlib/
+.DS_Store
+*.log
+*.swp
+*.swo
+
+# Research administration and participant material
+*IRB*
+*consent*
+participant_data/
+

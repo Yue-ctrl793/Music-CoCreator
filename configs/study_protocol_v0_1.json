@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "protocol_id": "melody-continuation-v0.1",
+  "status": "provisional",
+  "task": {
+    "seed_bars": 4,
+    "target_bars": 8,
+    "phrase_bars": 4,
+    "grid": {
+      "beats_per_bar": 4,
+      "steps_per_beat": 4
+    }
+  },
+  "generation": {
+    "initial_candidates_per_review": 3,
+    "max_regeneration_requests_per_task": 1,
+    "budget_enforcement": "provisional_not_for_data_collection",
+    "shared_controls": [
+      "density",
+      "register",
+      "pitch_range",
+      "rhythmic_activity",
+      "creativity"
+    ]
+  },
+  "conditions": {
+    "full_draft_first": {
+      "candidate_scope": "full_draft",
+      "intervention_policy": "after_complete_draft"
+    },
+    "phrase_interleaved": {
+      "candidate_scope": "phrase",
+      "intervention_policy": "after_each_phrase"
+    }
+  },
+  "logging": {
+    "event_schema_version": 1,
+    "anonymous_session_ids": true,
+    "persistence": "in_memory_until_consent_aware_storage_is_implemented"
+  },
+  "unresolved_design_decisions": [
+    "Confirm the 8-bar target and 4-bar phrase size through pilot testing.",
+    "Confirm how regeneration cost is matched across the two conditions.",
+    "Confirm whether final editing begins only after the complete draft in both conditions."
+  ]
+}
