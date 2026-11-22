@@ -1,6 +1,6 @@
 # Music-CoCreator
 
-Music-CoCreator is a research prototype for controllable symbolic-music co-creation. A user can write or import a melody seed, audition several continuations, edit the result in a piano roll, add harmony, and move back and forth between melody and chord development.
+Music-CoCreator is a prototype for controllable symbolic-music co-creation. A user can write or import a melody seed, audition several continuations, edit the result in a piano roll, add harmony, and move back and forth between melody and chord development.
 
 The project combines interaction design with model adaptation and evaluation. It integrates the pretrained MelodyT5 model through a MIDI-to-ABC adapter, uses transparent music-aware measurements to filter and compare candidates, and includes an experimental post-training pipeline for supervised fine-tuning (SFT), rejection-sampling fine-tuning (RSFT), and direct preference optimization (DPO).
 
@@ -92,5 +92,5 @@ This repository contains original integration, interface, evaluation, and traini
 
 ## Project status
 
-This is an active undergraduate research project and a portfolio snapshot rather than a packaged production application. Interfaces and experiment scripts may change as the post-training comparison and human evaluation are completed.
+This is an ongoing capstone project and a portfolio snapshot rather than a packaged production application. Interfaces and experiment scripts may change as the post-training comparison and human evaluation are completed.
 
