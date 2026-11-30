@@ -1,7 +1,7 @@
 # Music-CoCreator
 
 Music-CoCreator is a prototype for controllable symbolic-music co-creation. A user can write or import a melody seed, audition several continuations, edit the result in a piano roll, add harmony, and move back and forth between melody and chord development.
-![Music-CoCreator interface showing the melody editor and generation controls](docs/music-cocreator-interface-1.jpeg)
+![Music-CoCreator interface showing the harmony editor and generation controls](docs/music-cocreator-interface-1.jpeg)
 ![Music-CoCreator interface showing the melody editor and generation controls](docs/music-cocreator-interface-2.jpeg)
 
 The project combines interaction design with model adaptation and evaluation. It integrates the pretrained MelodyT5 model through a MIDI-to-ABC adapter, uses transparent music-aware measurements to filter and compare candidates, and includes an experimental post-training pipeline for supervised fine-tuning (SFT), rejection-sampling fine-tuning (RSFT), and direct preference optimization (DPO).
