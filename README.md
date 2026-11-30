@@ -67,7 +67,7 @@ Datasets, checkpoints, generated outputs, participant data, and API credentials 
 Python 3.12 is recommended. The setup script creates an isolated environment, downloads the official MelodyT5 source, and retrieves its pretrained checkpoint (approximately 1.36 GB):
 
 ```bash
-git clone <this-repository-url>
+git clone https://github.com/Yue-ctrl793/Music-CoCreator.git
 cd Music-CoCreator
 ./scripts/setup_melodyt5_poc.sh
 ```
